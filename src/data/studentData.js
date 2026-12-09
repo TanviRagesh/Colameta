@@ -1,0 +1,85 @@
+export const INITIAL_STUDENT_PROFILE = {
+  name: 'Aarav Sharma',
+  email: 'aarav.sharma@cbse.edu.in',
+  classLevel: 'Class 10',
+  section: '10-A',
+  school: 'Delhi Public School, New Delhi',
+  rollNo: '1042',
+  board: 'CBSE',
+  streakDays: 12,
+  preferredLanguage: 'hindi',
+};
+
+export const STUDENT_ANALYSIS = {
+  overallMastery: 68,
+  chaptersCompleted: 16,
+  totalChapters: 30,
+  weeklyActivity: [
+    { day: 'Mon', minutes: 45, score: 78 },
+    { day: 'Tue', minutes: 60, score: 82 },
+    { day: 'Wed', minutes: 35, score: 74 },
+    { day: 'Thu', minutes: 75, score: 88 },
+    { day: 'Fri', minutes: 50, score: 85 },
+    { day: 'Sat', minutes: 90, score: 91 },
+    { day: 'Sun', minutes: 65, score: 89 },
+  ],
+  subjectPerformance: [
+    { subject: 'Mathematics', mastery: 75, quizzesTaken: 14, avgAccuracy: 84, color: '#2563EB' },
+    { subject: 'Science', mastery: 62, quizzesTaken: 12, avgAccuracy: 79, color: '#06B6D4' },
+  ],
+  strengths: [
+    { topic: 'Quadratic Equations — Discriminant & Roots', subject: 'Mathematics', accuracy: 92 },
+    { topic: 'Balancing Chemical Equations', subject: 'Science', accuracy: 89 },
+    { topic: 'Polynomials & Factor Theorem', subject: 'Mathematics', accuracy: 86 },
+  ],
+  improvements: [
+    { topic: 'Oxidation & Reduction (Redox Agents)', subject: 'Science', accuracy: 58, tip: 'Review OIL RIG mnemonic & CuO + H₂ example' },
+    { topic: 'Trigonometric Identities Proofs', subject: 'Mathematics', accuracy: 64, tip: 'Practice converting expressions into sin θ & cos θ' },
+    { topic: 'Plaster of Paris & Water of Crystallisation', subject: 'Science', accuracy: 61, tip: 'Revise 373 K gypsum reaction formula' },
+  ],
+};
+
+export const INITIAL_BOOKMARKS = [
+  {
+    id: 'bm-1',
+    type: 'Mind Map',
+    chapterId: 'c10-sci-1',
+    title: 'Chemical Reactions & Equations',
+    subtitle: '4 Concept Branches • 13 Subtopics',
+    classLevel: 'Class 10',
+    subject: 'Science',
+    readTime: '8 min visual map',
+  },
+  {
+    id: 'bm-2',
+    type: 'Concept',
+    chapterId: 'c10-sci-1',
+    topicId: 't-redox',
+    title: 'Oxidation, Reduction & Corrosion',
+    subtitle: 'Includes OIL RIG trick & Hinglish notes',
+    classLevel: 'Class 10',
+    subject: 'Science',
+    readTime: '5 min read',
+  },
+  {
+    id: 'bm-3',
+    type: 'Mind Map',
+    chapterId: 'c10-math-1',
+    title: 'Quadratic Equations',
+    subtitle: '3 Concept Branches • Discriminant Rules',
+    classLevel: 'Class 10',
+    subject: 'Mathematics',
+    readTime: '6 min visual map',
+  },
+  {
+    id: 'bm-4',
+    type: 'Concept',
+    chapterId: 'c9-math-1',
+    topicId: 't-poly-identities',
+    title: 'Zeros & Factor Theorem',
+    subtitle: 'Class 9 Foundation • Algebraic Identities',
+    classLevel: 'Class 9',
+    subject: 'Mathematics',
+    readTime: '4 min read',
+  },
+];
